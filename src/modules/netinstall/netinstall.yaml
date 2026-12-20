@@ -10,6 +10,7 @@
      - cachyos-v3-mirrorlist
      - cachyos-v4-mirrorlist
      - cachyos-rate-mirrors
+     - mkinitcpio-openswap
      - chwd
 - name: "CachyOS kernels (hidden)"
   description: "CachyOS kernels to install"
